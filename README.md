@@ -2,6 +2,10 @@
 
 A cybersecurity self-assessment application designed to help small businesses identify security gaps and develop personalized security action plans.
 
+## Live Demo
+
+[Launch SecureBiz](https://securebiz-eojfse7rt4f7j4nhwzthey.streamlit.app/)
+
 ## Project Overview
 
 Small businesses often lack the resources and technical expertise needed to evaluate their cybersecurity practices. SecureBiz aims to make cybersecurity assessments more accessible, understandable, and actionable.
@@ -151,7 +155,6 @@ The assessment engine includes eight automated tests.
 | Questionnaire integrity | Passed |
 
 All eight tests passed during local development.
-
 Run the tests using:
 
 ```bash
